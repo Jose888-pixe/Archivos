@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Subir archivos (imágenes, PDFs, etc.)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Subir archivos</h1>
+      <p>Arrastrá y soltá o elegí archivos (imágenes, PDFs, audio, video, texto…). Todo ocurre en tu navegador.</p>
+    </header>
+
+    <section class="controls">
+      <label class="btn">
+        Seleccionar archivos
+        <input id="fileInput" type="file" multiple />
+      </label>
+
+      <button id="clearAll" class="btn secondary" type="button">Limpiar todo</button>
+
+      <div class="note">
+        <strong>Límite sugerido:</strong> 25&nbsp;MB por archivo  
+      </div>
+    </section>
+
+    <section id="dropArea" class="drop-area" aria-label="Zona para arrastrar y soltar archivos" tabindex="0">
+      <div class="drop-inner">
+        <div class="drop-icon" aria-hidden="true">⬆️</div>
+        <p>Soltá tus archivos acá</p>
+        <small>(también podés usar el botón “Seleccionar archivos”)</small>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="subtitle">Archivos seleccionados</h2>
+      <div id="gallery" class="gallery" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
